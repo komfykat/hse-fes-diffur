@@ -185,14 +185,14 @@
 #let linspan(..args) = {
   let input = args.pos()
 
-  math.angle.l
+  math.chevron.l
   for i in range(input.len() - 1) {
     input.at(i)
     math.comma
     math.thick
   }
   input.at(-1)
-  math.angle.r
+  math.chevron.r
 }
 #let scr(it) = text(
   features: ("ss01",),
